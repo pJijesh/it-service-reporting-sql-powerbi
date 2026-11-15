@@ -167,8 +167,8 @@ What was run, and what was not.
 **Run, with results.**
 
 - 132 tests pass (`python -m pytest`). They were run on Python 3.10, 3.11, 3.12 and 3.13 in November 2026, on
-  Linux. The default interpreter, Python 3.13, uses SQLite 3.53.1. GitHub Actions is configured for the same four versions
-  but has not run yet, because the repository had not been published when this was written.
+  Linux. The default interpreter, Python 3.13, uses SQLite 3.53.1. GitHub Actions runs the same four versions
+  and passes on the main branch.
 - The pipeline ran end to end. The committed `data/`, `model/` and `reports/` files are the output of that run.
 - The SQL clock was compared with an independent Python implementation for every measured ticket in the
   generated data (more than 4,000), and with hand-worked values for a 16 ticket fixture, including a ticket
